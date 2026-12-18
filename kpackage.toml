@@ -1,0 +1,15 @@
+[package]
+name = "ktypes"
+version = "0.1.0"
+license = "MIT"
+contract = "ktypes-1"
+repository = "https://github.com/pengzechen/ktypes"
+include = ["include"]
+
+[support]
+arch = ["any"]
+platform = ["any"]
+
+[[artifact]]
+from = "include/ktypes.h"
+to = "include/ktypes.h"
