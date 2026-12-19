@@ -3,7 +3,7 @@ name = "ktypes"
 version = "0.1.0"
 license = "MIT"
 contract = "ktypes-1"
-repository = "https://github.com/pengzechen/ktypes"
+repository = "https://github.com/kstar-labs/ktypes"
 include = ["include"]
 
 [support]
